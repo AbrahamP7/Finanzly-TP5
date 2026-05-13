@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finanzly - Panel Principal</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="navbar">
+        <div class="brand-container">
+            <img src="logo.png" alt="Logo Finanzly" class="brand-icon">
+            <div class="brand-text">
+                <h1 class="brand-name">FINANZLY</h1>
+                <span class="brand-slogan">GESTIÓN INTELIGENTE</span>
+            </div>
+        </div>
+        <nav class="main-nav">
+            <a href="index.html" class="nav-item active">🏠 Inicio</a>
+            <a href="#" class="nav-item">🔄 Transacciones</a>
+            <a href="#" class="nav-item">🎯 Metas</a>
+        </nav>
+    </header>
+
+    <main class="content">
+        <header class="content-header">
+            <div class="header-text">
+                <h1>Panel Principal</h1>
+                <p class="subtitle">Tu resumen financiero de un vistazo</p>
+            </div>
+            <button class="btn-primary">+ Nueva Transacción</button>
+        </header>
+
+        <section class="summary-grid">
+            <article class="card">
+                <h3>Balance Actual 💼</h3>
+                <h2>$777.000</h2>
+            </article>
+            <article class="card">
+                <h3>Total Ingresos 📈</h3>
+                <h2 class="text-green">$1.242.000</h2>
+            </article>
+            <article class="card">
+                <h3>Total Gastos 📉</h3>
+                <h2 class="text-red">$465.000</h2>
+            </article>
+        </section>
+
+        <section class="charts-grid">
+            <article class="card">
+                <h3>Gastos por Categoría</h3>
+                <p class="card-subtitle">Distribución de tus egresos</p>
+                <div class="chart-placeholder">
+                    <div class="fake-chart-pie">Gráfico numero 1</div>
+                </div>
+            </article>
+            <article class="card">
+                <h3>Vista Semanal</h3>
+                <p class="card-subtitle">Ingresos y gastos diarios</p>
+                <div class="chart-placeholder">
+                    <div class="fake-chart-bars">Gráfico numero 2</div>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2026 Finanzly - Emprendimientos Tecnológicos</p>
+    </footer>
+</body>
+</html>
